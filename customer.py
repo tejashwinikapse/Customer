@@ -8,9 +8,8 @@ smartphone = float(input("enter purchase amount of smartphone: "))
 
 smartwatch = float(input("enter purchase amount of smartwatch: "))
 
-bluetooth_speaker = float(input("enter purchase amount of bluetooth speaker: "))
 
-total_purchase = shoes + clothes + smartphone + smartwatch + bluetooth_speaker
+total_purchase = shoes + clothes + smartphone + smartwatch 
 
 print("Customer name: ",name)
 print("Price of shoes: Rs.  ",shoes)
